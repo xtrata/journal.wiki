@@ -9,10 +9,10 @@
 ### Sun 2 Feb 2025 
 
 * deployed marketing site v1 to xtrata.ai - win!
-* drafted sales
-* drafted pitch deck
+* drafted sales deck using app.pitch and ai 
+* drafted pitch deck using app.pitch
 * tested app
-* started this journal on github
+* started this journal
 
 next up
 * deploy app to app.xtrata.com
