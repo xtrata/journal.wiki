@@ -13,3 +13,8 @@
 * drafted pitch deck
 * tested app
 * started this journal on github
+
+next up
+* deploy app to app.xtrata.com
+* write down my possible ICP 
+* test with 5 unknown ICPs
